@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.local
+
+# Results
+results/*.json
+results/*.csv
+!results/.gitkeep
+
+# Visualizations
+visualizations/*.png
+visualizations/*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# System prompt (user-provided)
+system_prompt.txt
+
+# Scenarios (user-provided)
+scenarios/*.txt
+scenarios/*.md
+!scenarios/.gitkeep
+

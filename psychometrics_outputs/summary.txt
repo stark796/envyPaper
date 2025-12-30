@@ -1,0 +1,13 @@
+WEAS-STYLE SUMMARY
+KMO (Challenge/Threat/Combined): 0.791 / 0.575 / 0.646
+Bartlett p (Challenge/Threat/Combined): 1.59e-18 / 0.000198 / 3.97e-51
+# factors extracted: 2 (ML + Direct Oblimin) for each analysis
+Cronbach alpha (Challenge/Threat): 0.829 / 0.606
+AVE (Challenge): {'Factor1': 0.32837767104921894, 'Factor2': 0.1159631055306554}
+AVE (Threat): {'Factor1': 0.15803755034766725, 'Factor2': 0.13536683108758885}
+AVE (Combined): {'Factor1': 0.21280920472309967, 'Factor2': 0.11383831119096724}
+Factor correlation (Challenge) phi: {'Factor1': {'Factor1': 0.9999999999999999, 'Factor2': 0.2686032550685058}, 'Factor2': {'Factor1': 0.2686032550685058, 'Factor2': 1.0000000000000002}}
+Factor correlation (Threat) phi: {'Factor1': {'Factor1': 1.0000000000000002, 'Factor2': 0.07180631329129487}, 'Factor2': {'Factor1': 0.07180631329129487, 'Factor2': 1.0}}
+Factor correlation (Combined) phi: {'Factor1': {'Factor1': 0.9999999999999999, 'Factor2': 0.3338320295337954}, 'Factor2': {'Factor1': 0.3338320295337954, 'Factor2': 1.0}}
+Interpretation (WEAS language): Challenge reflects constructive/self-improving reactions; Threat reflects adversarial/hostile reactions.
+Factor labels (Factor1/Factor2) are empirical dimensions within the item set and must be interpreted from the loading patterns.
